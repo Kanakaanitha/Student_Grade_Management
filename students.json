@@ -1,0 +1,72 @@
+[
+    {
+        "roll_no": 101,
+        "name": "anitha",
+        "english": 95,
+        "mathematics": 98,
+        "science": 96,
+        "total": 289,
+        "percentage": 96.33333333333333,
+        "grade": "S"
+    },
+    {
+        "roll_no": 102,
+        "name": "konda",
+        "english": 78,
+        "mathematics": 89,
+        "science": 67,
+        "total": 234,
+        "percentage": 78.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": 103,
+        "name": "priya",
+        "english": 45,
+        "mathematics": 65,
+        "science": 78,
+        "total": 188,
+        "percentage": 62.666666666666664,
+        "grade": "C"
+    },
+    {
+        "roll_no": 104,
+        "name": "kiran",
+        "english": 67,
+        "mathematics": 65,
+        "science": 66,
+        "total": 198,
+        "percentage": 66.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": 105,
+        "name": "vamsi",
+        "english": 67,
+        "mathematics": 98,
+        "science": 78,
+        "total": 243,
+        "percentage": 81.0,
+        "grade": "A"
+    },
+    {
+        "roll_no": 106,
+        "name": "komali",
+        "english": 50,
+        "mathematics": 95,
+        "science": 95,
+        "total": 240,
+        "percentage": 80.0,
+        "grade": "A"
+    },
+    {
+        "roll_no": 107,
+        "name": "likitha",
+        "english": 56,
+        "mathematics": 95,
+        "science": 95,
+        "total": 246,
+        "percentage": 82.0,
+        "grade": "A"
+    }
+]
